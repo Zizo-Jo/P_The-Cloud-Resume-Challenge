@@ -1,0 +1,10 @@
+# Cloud Resume · 2027-01-01
+
+## Current state
+The [frontend module](infra/modules/frontend/main.tf) defines bucket versioning and response headers. The [backend module](infra/modules/backend/main.tf) defines point-in-time recovery, tracing and API access logging. Live AWS settings have not been verified in this documentation pass.
+
+## Next check
+Review [.checkov.yaml](.checkov.yaml) against the current resources. For each exception, identify the control and residual risk before changing it. Use the [runbook](docs/runbook.md) and [game day record](docs/gameday/2026-10-21.md) for operational context.
+
+## Verification
+In an isolated Python 3.12 environment install `tests/requirements.txt` and run `python -m pytest`. For infrastructure edits run `terraform fmt -check -recursive infra` and review the [deployment triggers](.github/workflows/deploy.yml). Record local checks separately from any authorized deployment evidence.

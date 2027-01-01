@@ -124,6 +124,6 @@ terraform init
 terraform plan -out=tfplan && terraform apply tfplan
 ```
 
-## 🗺️ Roadmap
+## Operations and maintenance
 
-Hardening in progress, tracked as the `TODO Phase 2` lines in [`.checkov.yaml`](.checkov.yaml): API access logging, security response headers, S3 versioning, DynamoDB point-in-time recovery and X-Ray tracing.
+The [frontend](infra/modules/frontend/main.tf) defines S3 versioning and security response headers. The [backend](infra/modules/backend/main.tf) defines API access logging, DynamoDB point-in-time recovery and X-Ray tracing. See the [runbook](docs/runbook.md) for operational checks and [project status](STATUS.md) for outstanding verification.
