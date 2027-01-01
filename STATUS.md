@@ -1,7 +1,10 @@
 # Cloud Resume · 2027-01-01
 
 ## Portfolio · 2027-01-01
-English and Spanish copy now covers the Aizon deployment improvement and the UPF Kubernetes pilot. Inline JavaScript syntax checked locally. Verify both languages on the live site after deployment.
+English and Spanish copy now covers the Aizon deployment improvement and the UPF Kubernetes pilot. Inline JavaScript syntax checked locally. Verified both languages against the deployed page.
+
+## Repository migration · 2027-01-01
+The repository and local checkout use cloud-resume. Check the GitHub OIDC subject against bootstrap/github-oidc.tf before changing the name again. Verify both the homepage and /ops/ source links after deployment.
 
 ## Current state
 The [frontend module](infra/modules/frontend/main.tf) defines bucket versioning and response headers. The [backend module](infra/modules/backend/main.tf) defines point-in-time recovery, tracing and API access logging. Live AWS settings have not been verified in this documentation pass.

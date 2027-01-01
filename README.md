@@ -1,8 +1,8 @@
 # ☁️ The Cloud Resume Challenge (Terraform & AWS Edition)
 
-[![PR checks](https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge/actions/workflows/pr.yml/badge.svg)](https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge/actions/workflows/pr.yml)
-[![Deploy](https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge/actions/workflows/deploy.yml/badge.svg)](https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge/actions/workflows/deploy.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge/badge)](https://scorecard.dev/viewer/?uri=github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge)
+[![PR checks](https://github.com/Zizo-Jo/cloud-resume/actions/workflows/pr.yml/badge.svg)](https://github.com/Zizo-Jo/cloud-resume/actions/workflows/pr.yml)
+[![Deploy](https://github.com/Zizo-Jo/cloud-resume/actions/workflows/deploy.yml/badge.svg)](https://github.com/Zizo-Jo/cloud-resume/actions/workflows/deploy.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Zizo-Jo/cloud-resume/badge)](https://scorecard.dev/viewer/?uri=github.com/Zizo-Jo/cloud-resume)
 [![Terraform](https://img.shields.io/badge/Terraform-1.10+-purple?logo=terraform)](https://www.terraform.io/)
 [![AWS](https://img.shields.io/badge/AWS-Serverless-orange?logo=amazon-aws)](https://aws.amazon.com/)
 [![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)](https://www.python.org/)
