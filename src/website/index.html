@@ -205,10 +205,10 @@
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow"><i class="fas fa-location-dot"></i> <span data-i18n="hero.location">Barcelona · currently on exchange in Taipei</span></div>
+        <div class="eyebrow"><i class="fas fa-location-dot"></i> <span data-i18n="hero.location">Barcelona, Spain</span></div>
         <h1>Zihao Zhou</h1>
         <p class="role" data-i18n="hero.role">Cloud &amp; DevOps Engineer</p>
-        <p class="lead" data-i18n="hero.lead">I build and run cloud infrastructure as code: AWS, Terraform and GitHub Actions, with a focus on security, automation and low cost. The terminal on this page is not a demo: it queries this site's real API and status.</p>
+        <p class="lead" data-i18n="hero.lead">I’m a final-year engineering student at UPF. At Aizon, I helped cut AWS deployment times from 30–60 minutes to about 15. My thesis explores how quickly Kubernetes workloads respond to scaling decisions.</p>
         <div class="cta">
           <a class="btn primary" href="#how"><i class="fas fa-diagram-project"></i> <span data-i18n="hero.how">See how it works</span></a>
           <a class="btn" href="https://github.com/Zizo-Jo" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
@@ -294,18 +294,18 @@
         <span class="meta" data-i18n="exp.aizon.when">Mar 2026 – Aug 2026 · Barcelona</span>
       </div>
       <ul class="points">
-        <li data-i18n="exp.aizon.1">Provisioned and managed secure AWS infrastructure as code with OpenTofu (Terraform), Terragrunt and CloudFormation.</li>
-        <li data-i18n="exp.aizon.2">Ran infrastructure rollouts and the commissioning and decommissioning of product environments through automated CI/CD pipelines, tracked in Jira.</li>
-        <li data-i18n="exp.aizon.3">Maintained GitHub Actions workflows and wrote Python and Bash scripts to streamline CI/CD operations.</li>
-        <li data-i18n="exp.aizon.4">Patched vulnerabilities and audited third-party dependencies for ISO 27001, SOC 2 and GAMP compliance.</li>
+        <li data-i18n="exp.aizon.1">Managed infrastructure across 30+ isolated client environments using versioned OpenTofu modules, Terragrunt and AWS SSO.</li>
+        <li data-i18n="exp.aizon.2">Parallelized steps in GitHub Actions to reduce deployment time by 50–75%.</li>
+        <li data-i18n="exp.aizon.3">Converted client-specific Terraform configurations into shared YAML manifests and checked plans locally and in CI.</li>
+        <li data-i18n="exp.aizon.4">Documented IAM permission changes in Jira and co-wrote the DevOps onboarding guide for a regulated biopharma platform.</li>
       </ul>
-      <div class="tags"><span class="tag">AWS</span><span class="tag">OpenTofu</span><span class="tag">Terragrunt</span><span class="tag">CloudFormation</span><span class="tag">GitHub Actions</span><span class="tag">Python</span><span class="tag">Bash</span></div>
+      <div class="tags"><span class="tag">AWS</span><span class="tag">OpenTofu</span><span class="tag">Terragrunt</span><span class="tag">Glue</span><span class="tag">SageMaker</span><span class="tag">GitHub Actions</span><span class="tag">Python</span><span class="tag">Bash</span></div>
     </div>
   </section>
 
   <section id="projects" class="reveal">
     <h2 data-i18n="proj.title">Projects</h2>
-    <p class="section-sub" data-i18n="proj.sub">Built to be run like production, not just to work once.</p>
+    <p class="section-sub" data-i18n="proj.sub">From measuring scaling delays to testing recovery in production.</p>
     <div class="card lift">
       <div class="card-head">
         <h3 data-i18n="proj.site.name">This website: a production-grade serverless platform</h3>
@@ -315,7 +315,7 @@
         <li data-i18n="proj.site.1">Pull-request pipeline with security scanning and the Terraform plan posted for review; merging deploys with short-lived OIDC credentials.</li>
         <li data-i18n="proj.site.2">Least privilege down to a single database item; the pipeline cannot change its own permissions.</li>
         <li data-i18n="proj.site.3">Alarms, an external uptime probe, nightly drift detection, a runbook and a public status page.</li>
-        <li data-i18n="proj.site.4">Recovered a lost Terraform state with zero downtime. Runs inside the AWS free tier.</li>
+        <li data-i18n="proj.site.4">Ran a three-fault recovery exercise covering S3 rollback and DynamoDB point-in-time recovery.</li>
       </ul>
       <div class="links">
         <a href="https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="proj.code">Source code</span></a>
@@ -329,9 +329,10 @@
         <div class="tags"><span class="tag">Docker</span><span class="tag">ECR</span><span class="tag">ECS Fargate</span><span class="tag">Flask</span></div>
       </div>
       <div class="card lift">
-        <div class="card-head"><h3 data-i18n="proj.k8s.name">Kubernetes application management</h3></div>
-        <p class="meta" data-i18n="proj.k8s.1">YAML manifests to deploy, scale and manage a Flask REST API with a MongoDB database on Minikube.</p>
-        <div class="tags"><span class="tag">Kubernetes</span><span class="tag">Minikube</span><span class="tag">MongoDB</span></div>
+        <div class="card-head"><h3 data-i18n="proj.k8s.name">Kubernetes autoscaling · UPF thesis in progress</h3></div>
+        <p class="meta" data-i18n="proj.k8s.1">Moved three workloads to Kubernetes with Helm. In a 15-trial pilot, I collected 600 samples to measure how long performance took to stabilize after a scaling change.</p>
+        <div class="tags"><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">Prometheus</span><span class="tag">Python</span></div>
+        <div class="links"><a href="https://github.com/Zizo-Jo/k8s-multidimensional-autoscaler" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="proj.code">Source code</span></a></div>
       </div>
     </div>
   </section>
@@ -342,11 +343,11 @@
     <div class="card">
       <div class="skill-group">
         <h3 data-i18n="skills.cloud">Cloud &amp; IaC</h3>
-        <div class="tags"><span class="tag">AWS: EC2, S3, Lambda, API Gateway, DynamoDB, ECS, ECR, VPC, IAM, Route 53</span><span class="tag">Terraform / OpenTofu</span><span class="tag">Terragrunt</span><span class="tag">CloudFormation</span></div>
+        <div class="tags"><span class="tag">AWS: EC2, S3, Lambda, API Gateway, DynamoDB, ECS, ECR, VPC, IAM, Route 53</span><span class="tag">Terraform / OpenTofu</span><span class="tag">Terragrunt</span><span class="tag">Glue</span><span class="tag">SageMaker</span></div>
       </div>
       <div class="skill-group">
         <h3 data-i18n="skills.cicd">CI/CD &amp; operations</h3>
-        <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">OIDC</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Git</span><span class="tag">Linux (Ubuntu)</span><span class="tag">CloudWatch</span><span class="tag">Checkov</span><span class="tag">tflint</span></div>
+        <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">OIDC</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Git</span><span class="tag">Linux (Ubuntu)</span><span class="tag">CloudWatch</span><span class="tag">Checkov</span><span class="tag">tflint</span><span class="tag">Helm</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div>
       </div>
       <div class="skill-group">
         <h3 data-i18n="skills.dev">Programming &amp; scripting</h3>
@@ -357,16 +358,16 @@
 
   <section id="education" class="reveal">
     <h2 data-i18n="edu.title">Education &amp; certifications</h2>
-    <p class="section-sub" data-i18n="edu.sub">Studying telecom networks in Barcelona and computer science in Taipei.</p>
+    <p class="section-sub" data-i18n="edu.sub">Telecommunications at UPF with a computer science exchange at NTU.</p>
     <div class="grid-2">
       <div class="card">
         <div class="row">
           <div><strong data-i18n="edu.upf">Telecommunications Network Engineering</strong><span class="meta" data-i18n="edu.upf.where">Universitat Pompeu Fabra · taught in English</span></div>
-          <span class="meta" data-i18n="edu.upf.when">2023 – present</span>
+          <span class="meta" data-i18n="edu.upf.when">Sep 2023 – expected Jun 2027</span>
         </div>
         <div class="row">
           <div><strong data-i18n="edu.ntu">Computer Science &amp; Information Engineering</strong><span class="meta" data-i18n="edu.ntu.where">National Taiwan University · exchange</span></div>
-          <span class="meta">2026</span>
+          <span class="meta">09/2026 – 01/2027</span>
         </div>
       </div>
       <div class="card">
@@ -375,7 +376,7 @@
           <a href="https://www.credly.com/badges/ec97558b-dab5-41d9-85c2-4d1158672f18/public_url" target="_blank" rel="noopener" data-i18n="edu.verify">Verify</a>
         </div>
         <div class="row">
-          <div><strong data-i18n="lang.title">Languages</strong><span class="meta" data-i18n="lang.list">Chinese (native) · English (C1, professional) · Spanish (working proficiency)</span></div>
+          <div><strong data-i18n="lang.title">Languages</strong><span class="meta" data-i18n="lang.list">Chinese (native) · English (full professional proficiency) · Spanish (working proficiency)</span></div>
         </div>
       </div>
     </div>
@@ -385,7 +386,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Zihao Zhou</span>
+    <span>© 2027 Zihao Zhou</span>
     <span data-i18n-html="footer.built">Deployed by <a href="https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge" target="_blank" rel="noopener">GitHub Actions + Terraform</a> on AWS · <a href="/ops/">live status</a></span>
   </div>
 </footer>
@@ -398,9 +399,9 @@
   // ---------------------------------------------------------------- language
   var ES = {
     "nav.how": "Cómo funciona", "nav.experience": "Experiencia", "nav.projects": "Proyectos", "nav.skills": "Habilidades", "nav.status": "Estado",
-    "hero.location": "Barcelona · ahora de intercambio en Taipéi",
+    "hero.location": "Barcelona, España",
     "hero.role": "Ingeniero Cloud y DevOps",
-    "hero.lead": "Construyo y opero infraestructura cloud como código: AWS, Terraform y GitHub Actions, con foco en seguridad, automatización y costes bajos. El terminal de esta página no es una demo: consulta la API y el estado reales de esta web.",
+    "hero.lead": "Estoy en el último curso de Ingeniería de Redes de Telecomunicación en la UPF. En Aizon ayudé a reducir los despliegues en AWS de 30–60 minutos a unos 15. En mi TFG estudio cuánto tardan las aplicaciones en responder al escalado en Kubernetes.",
     "hero.how": "Ver cómo funciona",
     "stat.cert": "Solutions Architect certificado", "stat.intern": "Prácticas en Aizon, 2026", "stat.cost": "al mes, lo que cuesta esta web", "stat.visits": "visitas, contadas por una Lambda",
     "how.title": "Cómo funciona esta web",
@@ -415,27 +416,27 @@
     "pipe.loading": "Cargando la última ejecución…",
     "exp.title": "Experiencia", "exp.sub": "Infraestructura cloud en producción en un sector regulado.",
     "exp.aizon.role": "DevOps Engineer en prácticas · Aizon (Bigfinite Barcelona)", "exp.aizon.when": "mar 2026 – ago 2026 · Barcelona",
-    "exp.aizon.1": "Aprovisioné y gestioné infraestructura segura en AWS como código con OpenTofu (Terraform), Terragrunt y CloudFormation.",
-    "exp.aizon.2": "Ejecuté despliegues de infraestructura y la puesta en marcha y retirada de entornos de producto con pipelines CI/CD automatizados, registrados en Jira.",
-    "exp.aizon.3": "Mantuve workflows de GitHub Actions y escribí scripts en Python y Bash para agilizar las operaciones de CI/CD.",
-    "exp.aizon.4": "Apliqué parches de vulnerabilidades y audité dependencias de terceros para cumplir ISO 27001, SOC 2 y GAMP.",
-    "proj.title": "Proyectos", "proj.sub": "Pensados para operar como en producción, no solo para funcionar una vez.",
+    "exp.aizon.1": "Gestioné la infraestructura de más de 30 entornos aislados de clientes con módulos versionados de OpenTofu, Terragrunt y AWS SSO.",
+    "exp.aizon.2": "Paralelicé pasos en GitHub Actions y reduje el tiempo de despliegue entre un 50 y un 75 %.",
+    "exp.aizon.3": "Migré configuraciones de Terraform específicas de cada cliente a un formato YAML común y validé los planes en local y en CI.",
+    "exp.aizon.4": "Documenté cambios de permisos de IAM en Jira y colaboré en la guía de incorporación a DevOps para una plataforma biofarmacéutica regulada.",
+    "proj.title": "Proyectos", "proj.sub": "Desde medir el tiempo de escalado hasta probar la recuperación en producción.",
     "proj.site.name": "Esta web: una plataforma serverless con prácticas de producción",
     "proj.site.1": "Pipeline de pull requests con análisis de seguridad y el plan de Terraform publicado para revisión; al fusionar se despliega con credenciales OIDC de corta duración.",
     "proj.site.2": "Mínimo privilegio hasta un único elemento de la base de datos; el pipeline no puede cambiar sus propios permisos.",
     "proj.site.3": "Alarmas, una sonda externa de disponibilidad, detección nocturna de drift, un runbook y una página de estado pública.",
-    "proj.site.4": "Recuperé un estado de Terraform perdido sin tiempo de inactividad. Funciona dentro de la capa gratuita de AWS.",
+    "proj.site.4": "Simulé tres fallos y probé la reversión de versiones en S3 y la recuperación a un momento dado en DynamoDB.",
     "proj.code": "Código fuente", "proj.status": "Estado en vivo",
     "proj.ecs.name": "Aplicación en contenedores en ECS Fargate",
     "proj.ecs.1": "GitHub Actions construye imágenes Docker multi-stage, las sube a ECR y despliega una app Flask en ECS Fargate con actualizaciones rolling sin interrupción.",
-    "proj.k8s.name": "Gestión de aplicaciones en Kubernetes",
-    "proj.k8s.1": "Manifiestos YAML para desplegar, escalar y gestionar una API REST en Flask con MongoDB en Minikube.",
+    "proj.k8s.name": "Autoescalado en Kubernetes · TFG en curso",
+    "proj.k8s.1": "Migré tres cargas de trabajo a Kubernetes con Helm. En 15 pruebas piloto recogí 600 muestras para medir cuánto tardaba el rendimiento en estabilizarse tras un cambio de escala.",
     "skills.title": "Habilidades", "skills.sub": "Lo que uso en el día a día.", "skills.cloud": "Cloud e IaC", "skills.cicd": "CI/CD y operaciones", "skills.dev": "Programación y scripting",
-    "edu.title": "Formación y certificaciones", "edu.sub": "Estudio redes de telecomunicación en Barcelona e informática en Taipéi.",
-    "edu.upf": "Ingeniería de Redes de Telecomunicación", "edu.upf.where": "Universitat Pompeu Fabra · en inglés", "edu.upf.when": "2023 – actualidad",
+    "edu.title": "Formación y certificaciones", "edu.sub": "Telecomunicaciones en la UPF con un intercambio de informática en la NTU.",
+    "edu.upf": "Ingeniería de Redes de Telecomunicación", "edu.upf.where": "Universitat Pompeu Fabra · en inglés", "edu.upf.when": "Sept. 2023 – fin previsto en jun. 2027",
     "edu.ntu": "Ciencias de la Computación e Ingeniería de la Información", "edu.ntu.where": "Universidad Nacional de Taiwán · intercambio",
     "edu.verify": "Verificar",
-    "lang.title": "Idiomas", "lang.list": "Chino (nativo) · Inglés (C1, profesional) · Español (nivel de trabajo)",
+    "lang.title": "Idiomas", "lang.list": "Chino (nativo) · Inglés (dominio profesional completo) · Español (competencia profesional)",
     "footer.built": "Desplegada con <a href=\"https://github.com/Zizo-Jo/P_The-Cloud-Resume-Challenge\" target=\"_blank\" rel=\"noopener\">GitHub Actions + Terraform</a> en AWS · <a href=\"/ops/\">estado en vivo</a>"
   };
   var EN = {};

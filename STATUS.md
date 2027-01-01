@@ -1,5 +1,8 @@
 # Cloud Resume · 2027-01-01
 
+## Portfolio · 2027-01-01
+English and Spanish copy now covers the Aizon deployment improvement and the UPF Kubernetes pilot. Inline JavaScript syntax checked locally. Verify both languages on the live site after deployment.
+
 ## Current state
 The [frontend module](infra/modules/frontend/main.tf) defines bucket versioning and response headers. The [backend module](infra/modules/backend/main.tf) defines point-in-time recovery, tracing and API access logging. Live AWS settings have not been verified in this documentation pass.
 
