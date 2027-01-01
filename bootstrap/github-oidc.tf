@@ -8,7 +8,7 @@ locals {
   # Immutable subject prefix: owner and repo are pinned by numeric ID, so a
   # deleted-and-recreated repo with the same name cannot assume these roles.
   # Source: GitHub repo Settings -> Actions -> OIDC.
-  github_sub_prefix = "repo:Zizo-Jo@137719619/P_The-Cloud-Resume-Challenge@1123254278"
+  github_sub_prefix = "repo:Zizo-Jo@137719619/cloud-resume@1123254278"
 }
 
 resource "aws_iam_openid_connect_provider" "github" {
